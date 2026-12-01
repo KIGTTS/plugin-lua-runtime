@@ -26,5 +26,39 @@
     "stickers-read": "读取你选择的照片和贴纸，用于对话或创作。",
     "stickers-write": "按你的要求制作、修改和整理照片与贴纸。",
     "network": "从官方仓库下载原生构建扩展。"
+  },
+  "permissionPurposeLocalizations": {
+    "en": {
+      "app-control": "Change app settings, send captions, or debug authorized Lua plugins at your request.",
+      "quick-text-read": "Read the Quick Text entries, groups, and web page files you select so they can be organized or edited.",
+      "quick-text-write": "Create, edit, import, and export Quick Text entries and web pages at your request.",
+      "stickers-read": "Read the photos and stickers you select to use in chats or creations.",
+      "stickers-write": "Create, edit, and organize photos and stickers at your request.",
+      "network": "Download the Native Build Extension from the official repository."
+    },
+    "ja": {
+      "app-control": "指示に従ってアプリの設定を変更したり、字幕を送信したり、許可された Lua プラグインをデバッグしたりします。",
+      "quick-text-read": "整理や編集のため、選んだクイックテキスト、グループ、ウェブページのファイルを読み取ります。",
+      "quick-text-write": "指示に従ってクイックテキストとウェブページを作成、編集、インポート、エクスポートします。",
+      "stickers-read": "会話や制作に使うため、選んだ写真とステッカーを読み取ります。",
+      "stickers-write": "指示に従って写真とステッカーを作成、編集、整理します。",
+      "network": "公式リポジトリからネイティブビルド拡張機能をダウンロードします。"
+    },
+    "ko": {
+      "app-control": "요청에 따라 앱 설정을 변경하거나 자막을 보내거나 승인된 Lua 플러그인을 디버깅합니다.",
+      "quick-text-read": "정리하거나 편집할 수 있도록 선택한 빠른 문구, 그룹과 웹 페이지 파일을 읽습니다.",
+      "quick-text-write": "요청에 따라 빠른 문구와 웹 페이지를 만들거나 수정하고, 가져오거나 내보냅니다.",
+      "stickers-read": "대화나 창작에 사용할 수 있도록 선택한 사진과 스티커를 읽습니다.",
+      "stickers-write": "요청에 따라 사진과 스티커를 만들고 수정하거나 정리합니다.",
+      "network": "공식 저장소에서 네이티브 빌드 확장 기능을 내려받습니다."
+    },
+    "zh-TW": {
+      "app-control": "依你的要求調整應用程式設定、傳送字幕，或對已授權的 Lua 外掛進行除錯。",
+      "quick-text-read": "讀取你選擇的快速文字、群組與網頁檔案，以便整理或編輯。",
+      "quick-text-write": "依你的要求建立、修改、匯入或匯出快速文字和網頁。",
+      "stickers-read": "讀取你選擇的照片與貼紙，供對話或創作用。",
+      "stickers-write": "依你的要求製作、修改及整理照片和貼紙。",
+      "network": "從官方儲存庫下載原生建置擴充功能。"
+    }
   }
 }
